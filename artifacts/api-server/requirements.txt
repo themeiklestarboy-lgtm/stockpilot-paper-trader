@@ -1,0 +1,11 @@
+# StockPilot AI backend dependencies.
+# Installed into the Replit Python environment; also mirrored here so the
+# project is runnable outside Replit with `pip install -r requirements.txt`.
+fastapi>=0.139.0
+uvicorn[standard]>=0.51.0
+pydantic>=2.13.4
+pydantic-settings>=2.14.2
+python-dotenv>=1.2.2
+apscheduler>=3.11.3
+pytest>=9.1.1
+httpx>=0.28.1

@@ -47,3 +47,10 @@ Thumbs.db
 # Replit
 .cache/
 .local/
+
+# StockPilot AI - simulated paper trading data (local SQLite + env overrides)
+artifacts/api-server/data/
+artifacts/api-server/.env
+.pythonlibs/
+__pycache__/
+*.pyc
